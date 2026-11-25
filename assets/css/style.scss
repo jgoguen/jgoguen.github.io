@@ -1,4 +1,4 @@
-@import "../../themes/coder/assets/scss/_variables";
+@use "../../themes/coder/assets/scss/_variables";
 
 // Most of the styling comes from http://getbootstrap.com/examples/justified-nav/
 body {
@@ -285,19 +285,19 @@ form {
 @media only screen {
   body {
     #progress-bar {
-      background-color: $bg-color-dark;
+      background-color: variables.$bg-color-dark;
     }
 
     &.colorscheme-dark {
       #progress-bar {
-        background-color: $bg-color;
+        background-color: variables.$bg-color;
       }
     }
 
     &.colorscheme-auto {
       @media (prefers-color-scheme: dark) {
         #progress-bar {
-          background-color: $bg-color;
+          background-color: variables.$bg-color;
         }
       }
     }

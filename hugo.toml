@@ -1,5 +1,4 @@
 baseURL = "https://jgoguen.ca/"
-languageCode = "en-ca"
 defaultcontentlanguage = "en"
 title = "Heap Overrun"
 theme = "coder"
@@ -17,6 +16,10 @@ date = ['date', 'publishDate', 'lastmod']
 expiryDate = ['expiryDate']
 lastmod = [':git', 'lastmod', 'date', 'publishDate']
 publishDate = ['publishDate', 'date']
+
+[languages]
+[languages.en]
+locale = "en-us"
 
 [permalinks]
 posts = '/posts/:year/:month/:day/:title/'

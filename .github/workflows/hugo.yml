@@ -17,7 +17,7 @@ jobs:
     if: github.event_name == 'schedule'
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           submodules: recursive
           fetch-depth: 1
@@ -30,7 +30,7 @@ jobs:
           curl -fsSL -X POST https://api.darkvisitors.com/robots-txts -H "Content-Type: application/json" -H "Authorization: Bearer ${{ secrets.DARKVISITORS_TOKEN }}" -d '{"agent_types": ["AI Agent", "AI Assistant", "AI Data Scraper", "AI Search Crawler", "Intelligence Gatherer", "Scraper", "SEO Crawler", "Undocumented AI Agent", "Uncategorized"]}' >>static/robots.txt
 
       - name: Commit new robots.txt
-        uses: EndBug/add-and-commit@v9
+        uses: EndBug/add-and-commit@v11
         with:
           add: static/robots.txt
           message: "chore(robots): Update robots.txt"
@@ -45,13 +45,13 @@ jobs:
       HUGO_CACHEDIR: /tmp/hugo-cache
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           submodules: recursive
           fetch-depth: 1
 
       - name: Hugo caches
-        uses: actions/cache@v5
+        uses: actions/cache@v6
         with:
           path: |
             ${{ env.HUGO_CACHEDIR }}
@@ -66,6 +66,7 @@ jobs:
         with:
           hugo-version: "latest"
           extended: true
+          dart-sass-version: "1.108.2"
 
       - name: Clean public directory
         run: rm -rf public
