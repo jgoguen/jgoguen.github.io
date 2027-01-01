@@ -579,6 +579,12 @@ Disallow: /
 User-agent: arabot
 Disallow: /
 
+# Intelligence Gatherer
+# https://knownagents.com/agents/arachnysspider
+
+User-agent: ArachnysSpider
+Disallow: /
+
 # Undocumented AI Agent
 # https://knownagents.com/agents/aranet-searchbot
 
@@ -1605,6 +1611,12 @@ Disallow: /
 User-agent: CompanyMapBot
 Disallow: /
 
+# AI Search Crawler
+# https://knownagents.com/agents/conarebot
+
+User-agent: ConareBot
+Disallow: /
+
 # Uncategorized
 # https://knownagents.com/agents/content-crawler-spider
 
@@ -1989,6 +2001,12 @@ Disallow: /
 User-agent: DeuSu
 Disallow: /
 
+# Intelligence Gatherer
+# https://knownagents.com/agents/diderot-bot
+
+User-agent: diderot-bot
+Disallow: /
+
 # AI Assistant
 # https://knownagents.com/agents/diffbot-user
 
@@ -2329,6 +2347,12 @@ Disallow: /
 # https://knownagents.com/agents/epivozcrawler
 
 User-agent: EpivozCrawler
+Disallow: /
+
+# AI Search Crawler
+# https://knownagents.com/agents/epochal-search
+
+User-agent: Epochal-Search
 Disallow: /
 
 # Uncategorized
@@ -2733,6 +2757,12 @@ Disallow: /
 User-agent: fr-crawler
 Disallow: /
 
+# AI Search Crawler
+# https://knownagents.com/agents/freeserpaibot
+
+User-agent: FreeSerpAIBot
+Disallow: /
+
 # Uncategorized
 # https://knownagents.com/agents/freewebmonitoring-sitechecker
 
@@ -2821,6 +2851,12 @@ Disallow: /
 # https://knownagents.com/agents/generalcrawlbot
 
 User-agent: GeneralCrawlBot
+Disallow: /
+
+# AI Search Crawler
+# https://knownagents.com/agents/generalretrievalbot
+
+User-agent: GeneralRetrievalBot
 Disallow: /
 
 # Uncategorized
@@ -3225,6 +3261,12 @@ Disallow: /
 User-agent: HetrixTools Uptime Monitoring Bot
 Disallow: /
 
+# Intelligence Gatherer
+# https://knownagents.com/agents/heyjaredbot
+
+User-agent: HeyJaredBot
+Disallow: /
+
 # Uncategorized
 # https://knownagents.com/agents/hgfalphaxcrawl
 
@@ -3571,6 +3613,12 @@ Disallow: /
 # https://knownagents.com/agents/jamies-spider
 
 User-agent: Jamie's Spider
+Disallow: /
+
+# Scraper
+# https://knownagents.com/agents/jaunt
+
+User-agent: Jaunt
 Disallow: /
 
 # Uncategorized
@@ -4489,6 +4537,12 @@ Disallow: /
 # https://knownagents.com/agents/minorus-fediverse-crawler
 
 User-agent: Minoru's Fediverse Crawler
+Disallow: /
+
+# AI Data Scraper
+# https://knownagents.com/agents/mirendilbot
+
+User-agent: MirendilBot
 Disallow: /
 
 # Uncategorized
@@ -6315,6 +6369,12 @@ Disallow: /
 User-agent: ServerHunterSpider
 Disallow: /
 
+# Intelligence Gatherer
+# https://knownagents.com/agents/shadowbroker
+
+User-agent: Shadowbroker
+Disallow: /
+
 # AI Assistant
 # https://knownagents.com/agents/shap-user
 
@@ -6523,6 +6583,12 @@ Disallow: /
 # https://knownagents.com/agents/slaccalebot
 
 User-agent: SlaccaleBot
+Disallow: /
+
+# AI Search Crawler
+# https://knownagents.com/agents/sledbot
+
+User-agent: SledBot
 Disallow: /
 
 # Uncategorized
@@ -7195,6 +7261,12 @@ Disallow: /
 # https://knownagents.com/agents/true-robot
 
 User-agent: True_Robot
+Disallow: /
+
+# Intelligence Gatherer
+# https://knownagents.com/agents/truerelevancebot
+
+User-agent: TrueRelevanceBot
 Disallow: /
 
 # Uncategorized
